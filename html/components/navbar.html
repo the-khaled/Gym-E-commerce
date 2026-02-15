@@ -1,0 +1,37 @@
+<header class="bg-[#0A0A0A]/30 backdrop-blur-md fixed top-0 left-0 right-0 z-50 ">
+  <div class="max-w-7xl mx-auto p-5 flex items-center justify-between">
+    <div class="flex items-center mr-5 gap-3">
+      <!-- <div class="w-10 h-10 bg-primary-500 rounded-xl flex items-center justify-center text-2xl">🏋️</div> -->
+      <!-- <div> -->
+        <h1 class="text-2xl font-bold tracking-tighter">Brave Store</h1>
+        <!-- <p class="text-[10px] text-zinc-500 -mt-1">FORGE YOUR STRENGTH</p> -->
+      <!-- </div> -->
+    </div>
+
+    <div class="flex items-center  gap-6">
+      <div class="relative w-96 hidden md:block">
+        <input id="search-input" type="text" 
+               class="w-full bg-zinc-900 border border-zinc-700 rounded-full py-3 px-5 pl-12 text-sm focus:outline-none focus:border-primary-500 transition-colors"
+               placeholder="Search dumbbells, benches..."/>
+        <i class="fa-solid fa-magnifying-glass absolute left-5 top-3.5 text-zinc-500"></i>
+      </div>
+
+    <nav class="hidden mx-10 md:flex items-center md:gap-8 text-sm font-medium">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#products" class="nav-link">Shop</a>
+      <a href="#categories" class="nav-link">Categories</a>
+      <a href="#" class="nav-link">Deals</a>
+    </nav>
+
+      <button id="account-btn" class="flex items-center gap-2 hover:text-primary-500 transition-colors">
+        <i class="fa-solid fa-user text-xl"></i>
+      </button>
+
+      <button id="cart-btn" class="relative flex items-center gap-2 hover:text-primary-500 transition-colors">
+        <i class="fa-solid fa-shopping-cart text-2xl"></i>
+        <span id="cart-count" 
+              class="absolute -top-1 -right-1 bg-primary-500 text-white text-[10px] font-bold w-5 h-5 flex items-center justify-center rounded-full">0</span>
+      </button>
+    </div>
+  </div>
+</header>

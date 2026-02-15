@@ -1,0 +1,13 @@
+
+{
+  "name": "forgefit-ecommerce",
+  "version": "1.0.0",
+  "description": "Premium Gym Equipment E-commerce - Vanilla HTML + Tailwind + JS",
+  "scripts": {
+    "dev": "tailwindcss -i ./css/main.css -o ./css/output.css --watch",
+    "build": "tailwindcss -i ./css/main.css -o ./css/output.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.14"
+  }
+}
